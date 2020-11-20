@@ -18,7 +18,7 @@ figure;plot(ebsd('Magnesium'),ebsd('Magnesium').orientations)
 
 
 
-Next we want to remove nan grains or small grains We also have a choice of reconstructing the EBSD using fill or another MTEX method. One can easily transfer grain properties to pixels and it is helpful for both the pixels and grains to be consistent
+Next we might want to remove nan grains or small grains depending on the analysis. We also have a choice of reconstructing the EBSD using fill or another MTEX method. One can easily transfer grain properties to EBSD pixels and it is helpful for both the pixels and grains to be consistent. Over and under cleaning can affect the statistics of the twin microstructure. Personally, I find TSL OIM grain reconstruction more flexible than MTEX and do most cleaning operation there. 
 ```matlab
 % remove 4 pixel grains and any grains with nan orientations. Fill EBSD to be consistent with grains
 ebsd(grains(grains.grainSize<=min_grain_sz)) = [];
