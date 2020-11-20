@@ -11,14 +11,17 @@ min_grain_sz=4;
 
 %Calculate the grains and ebsd grainId
 [grains,ebsd.grainId,ebsd.mis2mean] = calcGrains(ebsd('indexed'),'angle',seg_angle);
-figure;plot(grains,grains.meanOrientation)
+
+figure;plot(grains,grains.meanOrientation);
+mtexTitle('Uncleaned grains')
 figure;plot(ebsd('Magnesium'),ebsd('Magnesium').orientations)
+mtexTitle('Uncleaned EBSD')
 ```
 <img src="https://user-images.githubusercontent.com/7084261/99856145-564cfd00-2b56-11eb-8352-0c64c006e91f.png"  width="300"><img src="https://user-images.githubusercontent.com/7084261/99855934-e8a0d100-2b55-11eb-8fe6-cc3d80461ef1.png"  width="300">
 
 
 
-Next we might want to remove nan grains or small grains depending on the analysis. We also have a choice of reconstructing the EBSD using fill or another MTEX method. One can easily transfer grain properties to EBSD pixels and it is helpful for both the pixels and grains to be consistent. Over and under cleaning can affect the statistics of the twin microstructure. Personally, I find TSL OIM grain reconstruction more flexible than MTEX and do most cleaning operation there. 
+Next we might want to remove nan grains or small grains depending on the analysis. We also have a choice of reconstructing the EBSD using fill or another MTEX method. One can easily transfer grain properties to EBSD pixels and it is helpful for both the pixels and grains to be consistent. Over and under cleaning can affect the statistics of the twin microstructure e.g. removing small grains may improve estimate of the number of twins in a cluster, but reduce twin area fraction. Personally, I find TSL OIM grain reconstruction more flexible than MTEX and do most cleaning operations there. 
 ```matlab
 % remove 4 pixel grains and any grains with nan orientations. Fill EBSD to be consistent with grains
 ebsd(grains(grains.grainSize<=min_grain_sz)) = [];
