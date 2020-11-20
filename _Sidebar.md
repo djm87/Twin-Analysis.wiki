@@ -2,7 +2,7 @@
   * [Getting Started]()
     * [Installation](https://github.com/djm87/Twin-Analysis/wiki/Getting-Started-::-Installation)
     * [Simple Mg twinning example](https://github.com/djm87/Twin-Analysis/wiki/Getting-Started-::-Simple-Mg-twinning-example)
-      * [Reconstructing grains and cleaning EBSD]()
+      * [Reconstructing grains and cleaning EBSD](https://github.com/djm87/Twin-Analysis/wiki/Getting-Started-::-Simple-Mg-twinning-example-::-Reconstructing-grains-and-cleaning-EBSD)
       * [Setting up the input file]()
       * [Reconstructing twin family tree]()
       * [Visualizing results]()
