@@ -14,7 +14,7 @@ min_grain_sz=4;
 figure;plot(grains,grains.meanOrientation)
 figure;plot(ebsd('Magnesium'),ebsd('Magnesium').orientations)
 ```
-<img src="https://user-images.githubusercontent.com/7084261/99856145-564cfd00-2b56-11eb-8352-0c64c006e91f.png"  width="500"><img src="https://user-images.githubusercontent.com/7084261/99855934-e8a0d100-2b55-11eb-8fe6-cc3d80461ef1.png"  width="500">
+<img src="https://user-images.githubusercontent.com/7084261/99856145-564cfd00-2b56-11eb-8352-0c64c006e91f.png"  width="300"><img src="https://user-images.githubusercontent.com/7084261/99855934-e8a0d100-2b55-11eb-8fe6-cc3d80461ef1.png"  width="300">
 
 
 
@@ -31,7 +31,7 @@ mtexTitle('Cleaned grains')
 figure;plot(ebsd('Magnesium'),ebsd('Magnesium').orientations)
 mtexTitle('Cleaned EBSD')
 ```
-<img src="https://user-images.githubusercontent.com/7084261/99857382-1fc4b180-2b59-11eb-9672-92c416fa1ddc.png"  width="500"><img src="https://user-images.githubusercontent.com/7084261/99857387-22270b80-2b59-11eb-84a1-67bbb6518989.png"  width="500">
+<img src="https://user-images.githubusercontent.com/7084261/99857382-1fc4b180-2b59-11eb-9672-92c416fa1ddc.png"  width="300"><img src="https://user-images.githubusercontent.com/7084261/99857387-22270b80-2b59-11eb-84a1-67bbb6518989.png"  width="300">
 
 Finally, we want to save for later 
 ```matlab
