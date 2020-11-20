@@ -1,4 +1,4 @@
-  * [Home](https://github.com/djm87/Twin-Analysis/wiki/Home)
+* [Home](https://github.com/djm87/Twin-Analysis/wiki/Home)
   * [Getting Started]()
     * [Installation]()
     * [Simple Mg twinning example]()
