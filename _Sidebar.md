@@ -1,6 +1,6 @@
   * [Home](https://github.com/djm87/Twin-Analysis/wiki/Home)
   * [Getting Started]()
-    * [Installation]()
+    * [Installation](https://github.com/djm87/Twin-Analysis/wiki/Installation)
     * [Simple Mg twinning example]()
       * [Reconstructing grains and cleaning EBSD]()
       * [Setting up the input file]()
