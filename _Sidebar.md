@@ -11,6 +11,7 @@
     * [Cluster graph]()
     * [Family graph]()
       * [Family tree]()
+  * [Inputs]()
   * [Manual Corrections]()
     * [Cluster graph editor]()
     * [Family graph editor]()
