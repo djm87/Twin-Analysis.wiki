@@ -58,5 +58,12 @@ At this point we need to use the parentId from merge to update cluster and fragm
 ``` 
 
 The end result of the routine can be overlayed on the merged grains.
+```matlab
+labelNodes=false;labelEdges=false;plotG=true;legendOn=false;
+fhandle = plotGraph(grains,mGrains,G_clust,...
+    grains.meanOrientation,G_frag.Nodes.Id,...
+    labelNodes,labelEdges,legendOn,plotG,[]);
+mtexTitle('Graph overlay where edges connect a cluster');hold off 
+```
 
 <img src="https://user-images.githubusercontent.com/7084261/100017268-a3c0a880-2da8-11eb-865c-abccb9420853.png"  width="500">
