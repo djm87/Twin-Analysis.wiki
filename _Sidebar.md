@@ -8,7 +8,7 @@
       * [Visualizing results]()
   * [Description of the graphs]()
     * [Fragment graph](https://github.com/djm87/Twin-Analysis/wiki/Description-of-the-graphs-::-Fragment-graph)
-    * [Cluster graph]()
+    * [Cluster graph](https://github.com/djm87/Twin-Analysis/wiki/Description-of-the-graphs-::-Cluster-graph)
     * [Family graph]()
       * [Family tree]()
   * [Inputs]()
