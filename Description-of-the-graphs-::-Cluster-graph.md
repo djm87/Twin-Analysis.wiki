@@ -67,3 +67,12 @@ mtexTitle('Graph overlay where edges connect a cluster');hold off
 ```
 
 <img src="https://user-images.githubusercontent.com/7084261/100017268-a3c0a880-2da8-11eb-865c-abccb9420853.png"  width="500">
+
+ The main reason we compute the FamilyID for the cluster graph is for the interactive cleaning of the Cluster and later, the FamilyID allows a simple way to map properties from the Family graph to the Cluster graph. We can visualize the FamilyID for the merged grains.
+```matlab 
+figure;plot(grains,G_clust.Nodes.FamilyID,'noBoundary');hold on;
+plot(mGrains.boundary,'lineWidth',2,'lineColor','w');
+mtexTitle('Family ID');hold off  
+```
+<img src="https://user-images.githubusercontent.com/7084261/100018657-cb187500-2daa-11eb-8a7f-57a30fc927e8.png"  width="500">
+
