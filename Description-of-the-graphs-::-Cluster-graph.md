@@ -76,3 +76,4 @@ mtexTitle('Family ID');hold off
 ```
 <img src="https://user-images.githubusercontent.com/7084261/100018657-cb187500-2daa-11eb-8a7f-57a30fc927e8.png"  width="500">
 
+The cluster which has no twins has a FamilyID of 0 otherwise the FamilyID greater than 0.
