@@ -18,7 +18,7 @@ Using the combineCleaned array we can remove edges that should not be combined a
     [mGrains,parentId] = merge(grains,G_clust.Edges.pairs);  
 ```
 
-At this point we need to use the parentId from merge to update cluster and fragment graph, update families and types if the cluster stored in the fragment graph has changed.
+At this point we need to use the parentId from merge to update cluster and fragment graph, update families and types if the cluster stored in the fragment graph has changed. In GetGroupsToCompute the cluster in the family graph are mapped from the old clusters group id to the new group id.
 ```matlab 
     %Update which cluster has changed compared to the previously computed
     %G_clust that is stored in G_frag and reset properties if needed
