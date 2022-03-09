@@ -9,7 +9,7 @@ In this simple example, we apply the twin-analysis code to the Mg twin boundary 
  
 Outputs: 
 
-Any node based information can be plotted using MTEX's plot grains functionality. Two examples are given. The first is twin type, which is a map showing which grain fragments are a twin and their type (-1 is for unknown grain, and 0 is for not a twin).
+Any node based information can be plotted using MTEX's plot grains functionality. Two examples are given. The first is twin type, which is a map showing which grain fragments are a twin and their type (Highest type is for unknown grain, and 0 is for not a twin).
  
 ![Twin type](https://user-images.githubusercontent.com/7084261/157490440-26f5189b-3759-418a-9f3d-50f704b64836.png)
 
