@@ -2,3 +2,4 @@
   * [Getting Started]()
     * [Installation](https://github.com/djm87/Twin-Analysis/wiki/Getting-Started-::-Installation)
     * [Simple Mg twinning example](https://github.com/djm87/Twin-Analysis/wiki/Getting-Started-::-Simple-Mg-twinning-example)
+    * [Noncompound twin](https://github.com/djm87/Twin-Analysis/wiki/Getting-Started-::-Simple-Mg-twinning-example)
